@@ -21,3 +21,28 @@ cargo fmt --check
 - Docs live in the GitHub Wiki; keep `docs/` minimal staging content.
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Current Working & Connection Status
+
+**Status**: Stable and operational
+**Purpose**: Arch build server/abs tooling wrapper for package build management
+**Interconnects with**:
+- SigmaOS-makepkg (package building)
+- SigmaOS-arch-rebuild (dependency tracking)
+- SigmaOS-pacman (repository publishing)
+- SigmaOS-yay (AUR build integration)
+
+## AI Agent Rules for Future Development
+
+1. **Architecture**: Maintain build entry management with repository isolation
+2. **Testing**: Add integration tests with mock build server responses
+3. **Performance**: Optimize for large build queues (1000+ concurrent builds)
+4. **Security**: Validate build URLs and signatures before execution
+5. **Interconnectivity**: Integrate with SigmaOS-makepkg for automated build triggers
+
+## Inspiration from Open Source Components
+
+Architecture inspired by:
+- Arch Build Server (ABS)
+- Gentoo Portage build system
+- Fedora Koji build system
