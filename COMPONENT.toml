@@ -1,0 +1,9 @@
+[component]
+name = "asp"
+version = "0.1.0"
+description = "SigmaOS asp component - Arch build server/abs tooling wrapper"
+license = "GPL-3.0-or-later"
+category = "Packaging"
+keywords = ["asp", "abs", "arch", "build", "server", "pkgs"]
+homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp.git"
