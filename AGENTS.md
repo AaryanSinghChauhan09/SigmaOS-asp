@@ -46,3 +46,7 @@ Architecture inspired by:
 - Arch Build Server (ABS)
 - Gentoo Portage build system
 - Fedora Koji build system
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-asp-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
