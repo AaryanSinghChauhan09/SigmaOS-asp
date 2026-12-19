@@ -1,6 +1,6 @@
 ---
 name: sigmaos-asp-maintenance
-description: Maintain SigmaOS-asp (system): SigmaOS asp component - Arch build server/abs tooling wrapper
+description: "Maintain SigmaOS-asp (system): SigmaOS asp component - Arch build server/abs tooling wrapper"
 ---
 
 # SigmaOS-asp Maintenance & Parity Skill
