@@ -1,6 +1,6 @@
 # SigmaOS-asp
 
-SigmaOS asp component - Arch build server/abs tooling wrapper
+SigmaOS asp - Arch build server/abs tooling wrapper.
 
 ## Overview
 
