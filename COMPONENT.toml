@@ -7,3 +7,6 @@ category = "Packaging"
 keywords = ["asp", "abs", "arch", "build", "server", "pkgs"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp.git"
+
+[maturity]
+status = "implemented"
