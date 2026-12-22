@@ -6,7 +6,7 @@ SigmaOS asp component - Arch build server/abs tooling wrapper
 
 SigmaOS-asp is a SigmaOS component. **Category:** Packaging
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-asp`
 
 **Depends on:** (none)
 

@@ -8,5 +8,9 @@ keywords = ["asp", "abs", "arch", "build", "server", "pkgs"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-asp.git"
 
+[contract]
+provides = ["sigmaos-asp"]
+depends_on = []
+
 [maturity]
 status = "implemented"
