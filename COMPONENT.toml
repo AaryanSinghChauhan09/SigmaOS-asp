@@ -1,5 +1,5 @@
 [component]
-name = "asp"
+name = "SigmaOS-asp"
 version = "0.1.0"
 description = "SigmaOS asp - Arch build server/abs tooling wrapper"
 license = "GPL-3.0-or-later"
