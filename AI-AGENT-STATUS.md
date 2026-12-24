@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-asp
-- **Description:** SigmaOS asp - Arch build server/abs tooling wrapper
+- **Description:** Asp - Arch build server/abs tooling wrapper
 - **Implementation:** Rust — 2 source file(s), ~398 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

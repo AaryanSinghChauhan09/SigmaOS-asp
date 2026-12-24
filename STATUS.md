@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS asp - Arch build server/abs tooling wrapper
+- **Description:** Asp - Arch build server/abs tooling wrapper
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `asp` · Version `0.1.0` · Kind `-asp` · Category `Packaging`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-asp"
 version = "0.1.0"
-description = "SigmaOS asp - Arch build server/abs tooling wrapper"
+description = "Asp - Arch build server/abs tooling wrapper"
 language = "rust"
 license = "GPL-3.0-or-later"
 category = "Package Infrastructure"

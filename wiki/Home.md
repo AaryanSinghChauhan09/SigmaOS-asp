@@ -1,10 +1,10 @@
 # SigmaOS-asp
 
-SigmaOS asp - Arch build server/abs tooling wrapper.
+Asp - Arch build server/abs tooling wrapper.
 
 ## Overview
 
-`SigmaOS-asp` — SigmaOS asp - Arch build server/abs tooling wrapper. It follows the fleet-wide
+`SigmaOS-asp` — Asp - Arch build server/abs tooling wrapper. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
